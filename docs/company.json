@@ -1,0 +1,15 @@
+{
+  "id": "2878920",
+  "company": "CINA CARMANGERIE SRL",
+  "brand": "Cina Carmangerie",
+  "status": "activ",
+  "location": [
+    "Cluj-Napoca"
+  ],
+  "website": [
+    "https://www.cinacarmangerie.ro"
+  ],
+  "career": [],
+  "scraperFile": "https://github.com/peviitor-scrapers/cina-carmangerie-srl-python-scraper/actions/workflows/job-seeker-ro-spider.yml",
+  "lastScraped": "2026-12-02T17:51:49Z"
+}
